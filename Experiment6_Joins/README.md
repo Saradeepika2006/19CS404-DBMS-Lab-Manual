@@ -1,4 +1,4 @@
-# Experiment 6: Joins
+# Experiment 7: Joins
 
 ## AIM
 To study and implement different types of joins.
